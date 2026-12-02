@@ -1,0 +1,356 @@
+{
+  "experiment": "week3_visual_disturbance_2x2",
+  "instances": {
+    "L0-V0": {
+      "layout_id": 0,
+      "variation": 0,
+      "offsets_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.43,
+          -0.16
+        ],
+        [
+          0.55,
+          0.12
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.4300586052672376,
+          -0.1581279909324016
+        ],
+        "blue": [
+          0.5492186386830189,
+          0.11991752511158457
+        ]
+      }
+    },
+    "L0-V1": {
+      "layout_id": 0,
+      "variation": 1,
+      "offsets_mm": [
+        [
+          4,
+          -3
+        ],
+        [
+          -5,
+          2
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.434,
+          -0.163
+        ],
+        [
+          0.545,
+          0.122
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.4338501821481394,
+          -0.16099041956647883
+        ],
+        "blue": [
+          0.5453812778794482,
+          0.12183620551336993
+        ]
+      }
+    },
+    "L0-V2": {
+      "layout_id": 0,
+      "variation": 2,
+      "offsets_mm": [
+        [
+          -3,
+          5
+        ],
+        [
+          3,
+          -4
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.427,
+          -0.155
+        ],
+        [
+          0.553,
+          0.116
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.4273010077531744,
+          -0.15339715174814084
+        ],
+        "blue": [
+          0.5530559994865897,
+          0.11608016430801386
+        ]
+      }
+    },
+    "L0-V3": {
+      "layout_id": 0,
+      "variation": 3,
+      "offsets_mm": [
+        [
+          5,
+          4
+        ],
+        [
+          -2,
+          -5
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.435,
+          -0.156
+        ],
+        [
+          0.548,
+          0.115
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.43562371424032403,
+          -0.15350507088328824
+        ],
+        "blue": [
+          0.5472999582812336,
+          0.11416148390622853
+        ]
+      }
+    },
+    "L0-V4": {
+      "layout_id": 0,
+      "variation": 4,
+      "offsets_mm": [
+        [
+          -5,
+          -4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.425,
+          -0.164
+        ],
+        [
+          0.554,
+          0.125
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.424972896425512,
+          -0.1628954451532432
+        ],
+        "blue": [
+          0.5540153396874823,
+          0.12567356631694063
+        ]
+      }
+    },
+    "L2-V0": {
+      "layout_id": 2,
+      "variation": 0,
+      "offsets_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.42,
+          0.12
+        ],
+        [
+          0.56,
+          -0.13
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.4207019194132493,
+          0.1188299103456509
+        ],
+        "blue": [
+          0.5597713808928384,
+          -0.12951092712051135
+        ]
+      }
+    },
+    "L2-V1": {
+      "layout_id": 2,
+      "variation": 1,
+      "offsets_mm": [
+        [
+          4,
+          -3
+        ],
+        [
+          -5,
+          2
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.424,
+          0.117
+        ],
+        [
+          0.555,
+          -0.128
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.4244445937548446,
+          0.1150872360040556
+        ],
+        "blue": [
+          0.554974679888375,
+          -0.127592246718726
+        ]
+      }
+    },
+    "L2-V2": {
+      "layout_id": 2,
+      "variation": 2,
+      "offsets_mm": [
+        [
+          -3,
+          5
+        ],
+        [
+          3,
+          -4
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.417,
+          0.125
+        ],
+        [
+          0.563,
+          -0.134
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.41695924507165405,
+          0.12350825327264503
+        ],
+        "blue": [
+          0.5626494014955165,
+          -0.13334828792408204
+        ]
+      }
+    },
+    "L2-V3": {
+      "layout_id": 2,
+      "variation": 3,
+      "offsets_mm": [
+        [
+          5,
+          4
+        ],
+        [
+          -2,
+          -5
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.425,
+          0.124
+        ],
+        [
+          0.558,
+          -0.135
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.4245028588315911,
+          0.12251774696795543
+        ],
+        "blue": [
+          0.5578527004910531,
+          -0.1352669683258674
+        ]
+      }
+    },
+    "L2-V4": {
+      "layout_id": 2,
+      "variation": 4,
+      "offsets_mm": [
+        [
+          -5,
+          -4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "layout_xy_m": [
+        [
+          0.415,
+          0.116
+        ],
+        [
+          0.564,
+          -0.125
+        ]
+      ],
+      "navigation_reference_xy_m": {
+        "yellow": [
+          0.41508790790085637,
+          0.1150872360040556
+        ],
+        "blue": [
+          0.5645680818973018,
+          -0.12567356631694063
+        ]
+      }
+    }
+  },
+  "gains": {
+    "clean": 1.0,
+    "dim": 0.22
+  },
+  "radius_m": 0.05,
+  "rgb_transform": "clip-free uint8 round(RGB * gain) on all CV frames",
+  "navigation": "shared per-instance reference from separate unperturbed original CV observation; actual-position feedback at course input rate with 2 mm deadband",
+  "timeout_sim_s": 90.0,
+  "reference_sha256": "54b07acc835713f4d76733dfc40caac523a1942d24d49f04674975fe41a62ef3",
+  "optimized_sha256": "45cd2d3f6cd06325092d802169bfdd16fd52b6384222b5f7130b351b3d832e42",
+  "script_sha256": "3a689a8782f7262f8792e99d0365739748ed47f688d57a3ef4d1e877d5017cea"
+}

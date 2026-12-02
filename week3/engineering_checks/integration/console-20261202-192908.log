@@ -1,0 +1,21 @@
+engineering_checks/integration/20261202-192909-0ba204ac
+0 baseline None success placed_and_stable 47.86
+0 copilot 0.03 success placed_and_stable 46.16
+0 copilot 0.05 success placed_and_stable 46.16
+0 copilot 0.07 success placed_and_stable 46.16
+1 baseline None success placed_and_stable 49.76
+1 copilot 0.03 success placed_and_stable 48.12
+1 copilot 0.05 success placed_and_stable 48.12
+1 copilot 0.07 success placed_and_stable 48.12
+2 baseline None success placed_and_stable 48.14
+2 copilot 0.03 success placed_and_stable 46.42
+2 copilot 0.05 success placed_and_stable 46.42
+2 copilot 0.07 success placed_and_stable 46.42
+3 baseline None success placed_and_stable 50.9
+3 copilot 0.03 success placed_and_stable 49.3
+3 copilot 0.05 success placed_and_stable 49.3
+3 copilot 0.07 success placed_and_stable 49.3
+4 baseline None success placed_and_stable 48.26
+4 copilot 0.03 success placed_and_stable 46.64
+4 copilot 0.05 success placed_and_stable 46.62
+4 copilot 0.07 success placed_and_stable 46.62

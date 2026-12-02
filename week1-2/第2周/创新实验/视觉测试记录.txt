@@ -1,0 +1,12 @@
+﻿第 2 周视觉源代码归档测试
+环境：
+Python 3.12.10
+OpenCV 4.12.0 | NumPy 2.2.6 | pytest 8.4.2
+
+> python -m pytest -p no:cacheprovider tests/test_vision.py -q
+..                                                                       [100%]
+2 passed in 2.06s
+
+> python -m pytest -p no:cacheprovider tests/test_vision_robustness.py tests/test_vision_extension.py -q
+..........................                                               [100%]
+26 passed in 0.48s

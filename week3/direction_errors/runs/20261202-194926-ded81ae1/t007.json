@@ -1,0 +1,31 @@
+{
+  "trial_id": "t007",
+  "order": 7,
+  "seed": 20261021,
+  "pair": "L1-R1",
+  "layout_id": 1,
+  "repeat": 1,
+  "condition": "baseline",
+  "radius": null,
+  "error_seeds": {
+    "manual_pick": 994202736312747298,
+    "manual_place": 11523281968286947414
+  },
+  "kind": "synthetic_test",
+  "code_version": "5d766b7a82a6eff7ec7644e1f1158106d2bc80dcbabcd38014a3531d86728252",
+  "config_hash": "a2330cbde0dc379213897dda34ebb072ce0604cb15b6c4bd4a30564a41b8b672",
+  "total_wall_time": 3.365544399995997,
+  "wall_time_with_pause": 3.365544399995997,
+  "loading_wall_time": 1.7055880000043544,
+  "realtime_factor": 16.680808014319364,
+  "pause_wall_time": 0.0,
+  "success": true,
+  "termination_reason": "placed_and_stable",
+  "total_sim_time": 56.14000000000089,
+  "manual_time": 26.419999999999526,
+  "auto_time": 29.739999999999455,
+  "grasp_attempts": 1,
+  "assistance_count": 0,
+  "input_tick_count": 253,
+  "final_position_error": 0.0005106207594624323
+}

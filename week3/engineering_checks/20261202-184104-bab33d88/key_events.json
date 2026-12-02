@@ -1,0 +1,253 @@
+[
+  {
+    "event": "state",
+    "wall": 0.000274800000624964,
+    "state": "manual_pick",
+    "sim": 0,
+    "targets": {
+      "yellow": [
+        0.449773887584358,
+        -0.10017450040845131
+      ],
+      "blue": [
+        0.5204384326562387,
+        0.13910432912943813
+      ]
+    },
+    "detection_source": "rgb_hsv_topface_ray_plane_v2",
+    "detection_timestamp": 12.800000000000944,
+    "detection_reason": ""
+  },
+  {
+    "event": "baseline_armed",
+    "wall": 2.4383401999984926,
+    "sim": 1.7999999999990024,
+    "state": "manual_pick",
+    "anchor_xy": [
+      0.31973778799453423,
+      -0.042058910446513505
+    ],
+    "actual_xy": [
+      0.329835012469346,
+      -0.04000552349952769
+    ]
+  },
+  {
+    "event": "baseline_trigger",
+    "wall": 5.174317499997414,
+    "sim": 3.9199999999978274,
+    "state": "manual_pick",
+    "point": [
+      0.3668470624000735,
+      -0.03999815354774215
+    ]
+  },
+  {
+    "event": "state",
+    "wall": 5.1744298999983585,
+    "state": "align_pick",
+    "sim": 3.9199999999978274
+  },
+  {
+    "event": "state",
+    "wall": 5.185247400000662,
+    "state": "descend_pick",
+    "sim": 3.9399999999978164
+  },
+  {
+    "event": "state",
+    "wall": 14.54452019999735,
+    "state": "close_gripper",
+    "sim": 11.159999999995591
+  },
+  {
+    "event": "grasp",
+    "wall": 15.421653999997943,
+    "sim": 11.759999999996325,
+    "attached": false,
+    "point": [
+      0.3668470624000735,
+      -0.03999815354774215
+    ]
+  },
+  {
+    "event": "state",
+    "wall": 15.421794599998975,
+    "state": "lift",
+    "sim": 11.759999999996325
+  },
+  {
+    "event": "state",
+    "wall": 25.714260299999296,
+    "state": "manual_pick",
+    "sim": 18.840000000004977
+  },
+  {
+    "event": "state",
+    "wall": 25.725335299997823,
+    "state": "observe_retry",
+    "sim": 18.860000000005
+  },
+  {
+    "event": "retry_detection",
+    "wall": 39.661417399998754,
+    "sim": 28.520000000016807,
+    "valid": true,
+    "reason": "",
+    "source": "rgb_hsv_topface_ray_plane_v2",
+    "timestamp": 50.36000000001558,
+    "targets": {
+      "yellow": [
+        0.449773887584358,
+        -0.10017450040845131
+      ],
+      "blue": [
+        0.5204384326562387,
+        0.13910432912943813
+      ]
+    }
+  },
+  {
+    "event": "state",
+    "wall": 53.25928329999806,
+    "state": "manual_pick",
+    "sim": 37.8400000000282
+  },
+  {
+    "event": "baseline_armed",
+    "wall": 55.998202999999194,
+    "sim": 39.6400000000304,
+    "state": "manual_pick",
+    "anchor_xy": [
+      0.36610210294079826,
+      -0.0420695903644457
+    ],
+    "actual_xy": [
+      0.3753191362704223,
+      -0.04613622269393928
+    ]
+  },
+  {
+    "event": "baseline_trigger",
+    "wall": 61.58275629999844,
+    "sim": 43.540000000030254,
+    "state": "manual_pick",
+    "point": [
+      0.4473000218228611,
+      -0.0984028092332762
+    ]
+  },
+  {
+    "event": "state",
+    "wall": 61.58294009999736,
+    "state": "align_pick",
+    "sim": 43.540000000030254
+  },
+  {
+    "event": "state",
+    "wall": 61.6913327000002,
+    "state": "descend_pick",
+    "sim": 43.56000000003021
+  },
+  {
+    "event": "state",
+    "wall": 71.2546328999997,
+    "state": "close_gripper",
+    "sim": 50.78000000001338
+  },
+  {
+    "event": "grasp",
+    "wall": 72.06704849999733,
+    "sim": 51.400000000011936,
+    "attached": true,
+    "point": [
+      0.4473000218228611,
+      -0.0984028092332762
+    ]
+  },
+  {
+    "event": "state",
+    "wall": 72.06726259999778,
+    "state": "lift",
+    "sim": 51.400000000011936
+  },
+  {
+    "event": "state",
+    "wall": 81.73641940000016,
+    "state": "manual_place",
+    "sim": 59.21999999999371
+  },
+  {
+    "event": "baseline_armed",
+    "wall": 82.47042019999935,
+    "sim": 59.839999999992266,
+    "state": "manual_place",
+    "anchor_xy": [
+      0.44723499888802937,
+      -0.098389570386421
+    ],
+    "actual_xy": [
+      0.4502989097876484,
+      -0.08846464364380574
+    ]
+  },
+  {
+    "event": "baseline_trigger",
+    "wall": 93.61597979999715,
+    "sim": 68.73999999997153,
+    "state": "manual_place",
+    "point": [
+      0.5194302412318706,
+      0.1361649157373134
+    ]
+  },
+  {
+    "event": "state",
+    "wall": 93.61617370000022,
+    "state": "align_place",
+    "sim": 68.73999999997153
+  },
+  {
+    "event": "state",
+    "wall": 93.72869299999729,
+    "state": "descend_place",
+    "sim": 68.75999999997148
+  },
+  {
+    "event": "state",
+    "wall": 102.11703119999947,
+    "state": "release",
+    "sim": 75.55999999995564
+  },
+  {
+    "event": "state",
+    "wall": 102.89365999999791,
+    "state": "retreat",
+    "sim": 76.17999999995419
+  },
+  {
+    "event": "state",
+    "wall": 110.86586940000052,
+    "state": "settle",
+    "sim": 82.23999999994007
+  },
+  {
+    "event": "state",
+    "wall": 111.53190879999966,
+    "state": "success",
+    "sim": 82.77999999993881
+  },
+  {
+    "event": "terminal",
+    "wall": 111.53510679999818,
+    "success": true,
+    "termination_reason": "placed_and_stable",
+    "total_sim_time": 82.77999999993881,
+    "manual_time": 19.17999999999968,
+    "auto_time": 63.62000000000435,
+    "grasp_attempts": 2,
+    "assistance_count": 0,
+    "input_tick_count": 134,
+    "final_position_error": 0.0058108161023051755
+  }
+]

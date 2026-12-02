@@ -1,0 +1,176 @@
+{
+  "course_hash": "d2d9c8b232de1c1e5b392fd60c53fd75d04fe7394d72d4b97571feda58a1914a",
+  "reference_sha256": "54b07acc835713f4d76733dfc40caac523a1942d24d49f04674975fe41a62ef3",
+  "opencv": "4.12.0",
+  "python": "3.12.10",
+  "cpu": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "threads": 20,
+  "quality": {
+    "clean": {
+      "week2": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 8
+      },
+      "optimized": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 8
+      }
+    },
+    "global_gain_0.45": {
+      "week2": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 8
+      },
+      "optimized": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 8
+      }
+    },
+    "global_gain_0.22": {
+      "week2": {
+        "correct": 0,
+        "total": 8,
+        "accepted": 0
+      },
+      "optimized": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 8
+      }
+    },
+    "250_color_speckles": {
+      "week2": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 8
+      },
+      "optimized": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 8
+      }
+    },
+    "yellow_missing": {
+      "week2": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 0
+      },
+      "optimized": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 0
+      }
+    },
+    "duplicate": {
+      "week2": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 0
+      },
+      "optimized": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 0
+      }
+    },
+    "undersized_impostor": {
+      "week2": {
+        "correct": 0,
+        "total": 8,
+        "accepted": 8
+      },
+      "optimized": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 0
+      }
+    },
+    "strip_occlusion_25pct": {
+      "week2": {
+        "correct": 0,
+        "total": 8,
+        "accepted": 8
+      },
+      "optimized": {
+        "correct": 8,
+        "total": 8,
+        "accepted": 0
+      }
+    },
+    "local_shadow": {
+      "week2": {
+        "correct": 0,
+        "total": 8,
+        "accepted": 0
+      },
+      "optimized": {
+        "correct": 0,
+        "total": 8,
+        "accepted": 0
+      }
+    },
+    "equal_size_impostor": {
+      "week2": {
+        "correct": 0,
+        "total": 8,
+        "accepted": 8
+      },
+      "optimized": {
+        "correct": 0,
+        "total": 8,
+        "accepted": 8
+      }
+    }
+  },
+  "latency": {
+    "clean": {
+      "week2": {
+        "n": 160,
+        "median_ms": 2.4836,
+        "p95_ms": 4.066179999999999
+      },
+      "optimized": {
+        "n": 160,
+        "median_ms": 0.9006000000000001,
+        "p95_ms": 1.5086499999999992
+      }
+    },
+    "250_color_speckles": {
+      "week2": {
+        "n": 160,
+        "median_ms": 2.6188000000000002,
+        "p95_ms": 3.073175
+      },
+      "optimized": {
+        "n": 160,
+        "median_ms": 2.45885,
+        "p95_ms": 2.93412
+      }
+    }
+  },
+  "ablations": {
+    "whole_region_center": {
+      "case": "clean",
+      "total": 8,
+      "correct": 8,
+      "mean_accepted_yellow_mm": 1.6392226368125131
+    },
+    "fixed_value_80": {
+      "case": "global_gain_0.22",
+      "total": 8,
+      "correct": 0,
+      "mean_accepted_yellow_mm": null
+    },
+    "omit_size_prior": {
+      "case": "undersized_impostor",
+      "total": 8,
+      "correct": 0,
+      "mean_accepted_yellow_mm": 327.7246045415678
+    }
+  }
+}

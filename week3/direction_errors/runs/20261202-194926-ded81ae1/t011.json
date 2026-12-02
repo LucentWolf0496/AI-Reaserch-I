@@ -1,0 +1,31 @@
+{
+  "trial_id": "t011",
+  "order": 11,
+  "seed": 20261021,
+  "pair": "L2-R1",
+  "layout_id": 2,
+  "repeat": 1,
+  "condition": "copilot",
+  "radius": 0.05,
+  "error_seeds": {
+    "manual_pick": 13888732232838850555,
+    "manual_place": 12423139349079926484
+  },
+  "kind": "synthetic_test",
+  "code_version": "5d766b7a82a6eff7ec7644e1f1158106d2bc80dcbabcd38014a3531d86728252",
+  "config_hash": "a2330cbde0dc379213897dda34ebb072ce0604cb15b6c4bd4a30564a41b8b672",
+  "total_wall_time": 3.2128431999954046,
+  "wall_time_with_pause": 3.2128431999954046,
+  "loading_wall_time": 1.4210450000027777,
+  "realtime_factor": 15.923590668877234,
+  "pause_wall_time": 0.0,
+  "success": true,
+  "termination_reason": "placed_and_stable",
+  "total_sim_time": 51.160000000012495,
+  "manual_time": 18.039999999999704,
+  "auto_time": 33.13999999999958,
+  "grasp_attempts": 1,
+  "assistance_count": 2,
+  "input_tick_count": 181,
+  "final_position_error": 0.0008098789286072525
+}

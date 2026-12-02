@@ -1,0 +1,35 @@
+{
+  "kind": "synthetic_test",
+  "config": {
+    "physics_dt": 0.002,
+    "control_dt": 0.02,
+    "input_dt": 0.1,
+    "camera_dt": 0.1,
+    "render_dt": 0.03333333333333333,
+    "speed": 0.04,
+    "hover_height": 0.22,
+    "carry_height": 0.24,
+    "grasp_height": 0.015,
+    "release_height": 0.045,
+    "timeout": 90.0,
+    "action_timeout": 12.0,
+    "grasp_xy": 0.008,
+    "grasp_z": 0.008,
+    "grasp_angle": 0.15,
+    "grasp_cube_tilt": 0.15,
+    "grasp_yaw": 0.2,
+    "seed": 20261021
+  },
+  "config_hash": "a2330cbde0dc379213897dda34ebb072ce0604cb15b6c4bd4a30564a41b8b672",
+  "code_version": "5d766b7a82a6eff7ec7644e1f1158106d2bc80dcbabcd38014a3531d86728252",
+  "versions": {
+    "mujoco": "3.3.7",
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "matplotlib": "3.10.7",
+    "pygame": "2.6.1"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "timing": "headless_synthetic_not_human"
+}

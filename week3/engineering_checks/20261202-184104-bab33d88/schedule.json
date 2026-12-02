@@ -1,0 +1,362 @@
+[
+  {
+    "trial_id": "t000",
+    "layout_id": 0,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 0,
+    "order": 0,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t001",
+    "layout_id": 0,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 0,
+    "order": 1,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t002",
+    "layout_id": 0,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 0,
+    "order": 2,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t003",
+    "layout_id": 0,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 0,
+    "order": 3,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t004",
+    "layout_id": 0,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 1,
+    "order": 4,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t005",
+    "layout_id": 0,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 1,
+    "order": 5,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t006",
+    "layout_id": 0,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 1,
+    "order": 6,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t007",
+    "layout_id": 0,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 1,
+    "order": 7,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t008",
+    "layout_id": 1,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 0,
+    "order": 8,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t009",
+    "layout_id": 1,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 0,
+    "order": 9,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t010",
+    "layout_id": 1,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 0,
+    "order": 10,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t011",
+    "layout_id": 1,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 0,
+    "order": 11,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t012",
+    "layout_id": 1,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 1,
+    "order": 12,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t013",
+    "layout_id": 1,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 1,
+    "order": 13,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t014",
+    "layout_id": 1,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 1,
+    "order": 14,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t015",
+    "layout_id": 1,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 1,
+    "order": 15,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t016",
+    "layout_id": 2,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 0,
+    "order": 16,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t017",
+    "layout_id": 2,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 0,
+    "order": 17,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t018",
+    "layout_id": 2,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 0,
+    "order": 18,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t019",
+    "layout_id": 2,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 0,
+    "order": 19,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t020",
+    "layout_id": 2,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 1,
+    "order": 20,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t021",
+    "layout_id": 2,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 1,
+    "order": 21,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t022",
+    "layout_id": 2,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 1,
+    "order": 22,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t023",
+    "layout_id": 2,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 1,
+    "order": 23,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t024",
+    "layout_id": 3,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 0,
+    "order": 24,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t025",
+    "layout_id": 3,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 0,
+    "order": 25,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t026",
+    "layout_id": 3,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 0,
+    "order": 26,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t027",
+    "layout_id": 3,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 0,
+    "order": 27,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t028",
+    "layout_id": 3,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 1,
+    "order": 28,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t029",
+    "layout_id": 3,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 1,
+    "order": 29,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t030",
+    "layout_id": 3,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 1,
+    "order": 30,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t031",
+    "layout_id": 3,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 1,
+    "order": 31,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t032",
+    "layout_id": 4,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 0,
+    "order": 32,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t033",
+    "layout_id": 4,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 0,
+    "order": 33,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t034",
+    "layout_id": 4,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 0,
+    "order": 34,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t035",
+    "layout_id": 4,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 0,
+    "order": 35,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t036",
+    "layout_id": 4,
+    "condition": "copilot",
+    "radius": 0.03,
+    "repeat": 1,
+    "order": 36,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t037",
+    "layout_id": 4,
+    "condition": "copilot",
+    "radius": 0.07,
+    "repeat": 1,
+    "order": 37,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t038",
+    "layout_id": 4,
+    "condition": "copilot",
+    "radius": 0.05,
+    "repeat": 1,
+    "order": 38,
+    "seed": 20261021
+  },
+  {
+    "trial_id": "t039",
+    "layout_id": 4,
+    "condition": "baseline",
+    "radius": null,
+    "repeat": 1,
+    "order": 39,
+    "seed": 20261021
+  }
+]

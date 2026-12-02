@@ -1,0 +1,66 @@
+{
+  "layouts_xy_m": [
+    [
+      [
+        0.43,
+        -0.16
+      ],
+      [
+        0.55,
+        0.12
+      ]
+    ],
+    [
+      [
+        0.5,
+        -0.16
+      ],
+      [
+        0.42,
+        0.14
+      ]
+    ],
+    [
+      [
+        0.42,
+        0.12
+      ],
+      [
+        0.56,
+        -0.13
+      ]
+    ],
+    [
+      [
+        0.55,
+        0.1
+      ],
+      [
+        0.43,
+        -0.16
+      ]
+    ],
+    [
+      [
+        0.48,
+        -0.13
+      ],
+      [
+        0.55,
+        0.16
+      ]
+    ]
+  ],
+  "reversals_per_block": 1,
+  "block_size": 5,
+  "nominal_error_rate": 0.2,
+  "neutral_commands": "untouched and excluded from error indexing",
+  "noise_rule": "one uniformly selected slot per block of 5 nonzero commands, separately per manual phase",
+  "operator": "unit XY feedback toward its unperturbed initial RGB centers, zero within the deadband",
+  "deadband_m": 0.002,
+  "copilot_radius_m": 0.05,
+  "rgb_gain": 1.0,
+  "input_dt_s": 0.1,
+  "vision_sha256": "45cd2d3f6cd06325092d802169bfdd16fd52b6384222b5f7130b351b3d832e42",
+  "experiment_sha256": "9b18c77f515e578647ad2827f0914c6f429fe3ba7f21d35bfec2cfd4e6ac0988"
+}

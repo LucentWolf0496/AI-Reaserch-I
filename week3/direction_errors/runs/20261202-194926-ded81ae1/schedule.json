@@ -1,0 +1,282 @@
+[
+  {
+    "trial_id": "t000",
+    "order": 0,
+    "seed": 20261021,
+    "pair": "L0-R0",
+    "layout_id": 0,
+    "repeat": 0,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 17789468089534087242,
+      "manual_place": 10705334037087944837
+    }
+  },
+  {
+    "trial_id": "t001",
+    "order": 1,
+    "seed": 20261021,
+    "pair": "L0-R0",
+    "layout_id": 0,
+    "repeat": 0,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 17789468089534087242,
+      "manual_place": 10705334037087944837
+    }
+  },
+  {
+    "trial_id": "t002",
+    "order": 2,
+    "seed": 20261021,
+    "pair": "L0-R1",
+    "layout_id": 0,
+    "repeat": 1,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 7031358498556409441,
+      "manual_place": 5794615409001210299
+    }
+  },
+  {
+    "trial_id": "t003",
+    "order": 3,
+    "seed": 20261021,
+    "pair": "L0-R1",
+    "layout_id": 0,
+    "repeat": 1,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 7031358498556409441,
+      "manual_place": 5794615409001210299
+    }
+  },
+  {
+    "trial_id": "t004",
+    "order": 4,
+    "seed": 20261021,
+    "pair": "L1-R0",
+    "layout_id": 1,
+    "repeat": 0,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 7360842205245396170,
+      "manual_place": 2379001307486502
+    }
+  },
+  {
+    "trial_id": "t005",
+    "order": 5,
+    "seed": 20261021,
+    "pair": "L1-R0",
+    "layout_id": 1,
+    "repeat": 0,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 7360842205245396170,
+      "manual_place": 2379001307486502
+    }
+  },
+  {
+    "trial_id": "t006",
+    "order": 6,
+    "seed": 20261021,
+    "pair": "L1-R1",
+    "layout_id": 1,
+    "repeat": 1,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 994202736312747298,
+      "manual_place": 11523281968286947414
+    }
+  },
+  {
+    "trial_id": "t007",
+    "order": 7,
+    "seed": 20261021,
+    "pair": "L1-R1",
+    "layout_id": 1,
+    "repeat": 1,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 994202736312747298,
+      "manual_place": 11523281968286947414
+    }
+  },
+  {
+    "trial_id": "t008",
+    "order": 8,
+    "seed": 20261021,
+    "pair": "L2-R0",
+    "layout_id": 2,
+    "repeat": 0,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 8517359145681411821,
+      "manual_place": 1669446810388098855
+    }
+  },
+  {
+    "trial_id": "t009",
+    "order": 9,
+    "seed": 20261021,
+    "pair": "L2-R0",
+    "layout_id": 2,
+    "repeat": 0,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 8517359145681411821,
+      "manual_place": 1669446810388098855
+    }
+  },
+  {
+    "trial_id": "t010",
+    "order": 10,
+    "seed": 20261021,
+    "pair": "L2-R1",
+    "layout_id": 2,
+    "repeat": 1,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 13888732232838850555,
+      "manual_place": 12423139349079926484
+    }
+  },
+  {
+    "trial_id": "t011",
+    "order": 11,
+    "seed": 20261021,
+    "pair": "L2-R1",
+    "layout_id": 2,
+    "repeat": 1,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 13888732232838850555,
+      "manual_place": 12423139349079926484
+    }
+  },
+  {
+    "trial_id": "t012",
+    "order": 12,
+    "seed": 20261021,
+    "pair": "L3-R0",
+    "layout_id": 3,
+    "repeat": 0,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 3297374536911607513,
+      "manual_place": 2814492331666387954
+    }
+  },
+  {
+    "trial_id": "t013",
+    "order": 13,
+    "seed": 20261021,
+    "pair": "L3-R0",
+    "layout_id": 3,
+    "repeat": 0,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 3297374536911607513,
+      "manual_place": 2814492331666387954
+    }
+  },
+  {
+    "trial_id": "t014",
+    "order": 14,
+    "seed": 20261021,
+    "pair": "L3-R1",
+    "layout_id": 3,
+    "repeat": 1,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 17268362586975946893,
+      "manual_place": 1016966130128771635
+    }
+  },
+  {
+    "trial_id": "t015",
+    "order": 15,
+    "seed": 20261021,
+    "pair": "L3-R1",
+    "layout_id": 3,
+    "repeat": 1,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 17268362586975946893,
+      "manual_place": 1016966130128771635
+    }
+  },
+  {
+    "trial_id": "t016",
+    "order": 16,
+    "seed": 20261021,
+    "pair": "L4-R0",
+    "layout_id": 4,
+    "repeat": 0,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 923880024254854166,
+      "manual_place": 16745175779056122911
+    }
+  },
+  {
+    "trial_id": "t017",
+    "order": 17,
+    "seed": 20261021,
+    "pair": "L4-R0",
+    "layout_id": 4,
+    "repeat": 0,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 923880024254854166,
+      "manual_place": 16745175779056122911
+    }
+  },
+  {
+    "trial_id": "t018",
+    "order": 18,
+    "seed": 20261021,
+    "pair": "L4-R1",
+    "layout_id": 4,
+    "repeat": 1,
+    "condition": "copilot",
+    "radius": 0.05,
+    "error_seeds": {
+      "manual_pick": 6601235597901140152,
+      "manual_place": 13312506043464699881
+    }
+  },
+  {
+    "trial_id": "t019",
+    "order": 19,
+    "seed": 20261021,
+    "pair": "L4-R1",
+    "layout_id": 4,
+    "repeat": 1,
+    "condition": "baseline",
+    "radius": null,
+    "error_seeds": {
+      "manual_pick": 6601235597901140152,
+      "manual_place": 13312506043464699881
+    }
+  }
+]

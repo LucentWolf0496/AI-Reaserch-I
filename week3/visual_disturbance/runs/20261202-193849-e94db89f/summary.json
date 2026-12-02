@@ -1,0 +1,69 @@
+{
+  "trials": 40,
+  "paired_instances": 10,
+  "matched_raw_frame_slots": 30,
+  "groups": {
+    "original_clean": {
+      "trials": 10,
+      "vision_valid": 10,
+      "pick_takeover_trials": 10,
+      "place_takeover_trials": 10,
+      "stable_placements": 10,
+      "terminations": {
+        "placed_and_stable": 10
+      },
+      "vision_reasons": {},
+      "mean_yellow_xy_error_mm": 1.6496471946994524,
+      "mean_blue_xy_error_mm": 0.5939013085645393,
+      "mean_stable_placement_error_mm": 1.8903543328868153,
+      "mean_sim_seconds": 46.19800000002406
+    },
+    "original_dim": {
+      "trials": 10,
+      "vision_valid": 0,
+      "pick_takeover_trials": 0,
+      "place_takeover_trials": 0,
+      "stable_placements": 0,
+      "terminations": {
+        "timeout": 10
+      },
+      "vision_reasons": {
+        "yellow: missing, ambiguous or occluded": 10
+      },
+      "mean_yellow_xy_error_mm": null,
+      "mean_blue_xy_error_mm": null,
+      "mean_stable_placement_error_mm": null,
+      "mean_sim_seconds": 90.01999999992232
+    },
+    "optimized_clean": {
+      "trials": 10,
+      "vision_valid": 10,
+      "pick_takeover_trials": 10,
+      "place_takeover_trials": 10,
+      "stable_placements": 10,
+      "terminations": {
+        "placed_and_stable": 10
+      },
+      "vision_reasons": {},
+      "mean_yellow_xy_error_mm": 0.41928137140092664,
+      "mean_blue_xy_error_mm": 0.5939013085645393,
+      "mean_stable_placement_error_mm": 0.7735067365811175,
+      "mean_sim_seconds": 46.30200000002382
+    },
+    "optimized_dim": {
+      "trials": 10,
+      "vision_valid": 10,
+      "pick_takeover_trials": 10,
+      "place_takeover_trials": 10,
+      "stable_placements": 10,
+      "terminations": {
+        "placed_and_stable": 10
+      },
+      "vision_reasons": {},
+      "mean_yellow_xy_error_mm": 0.41928137140092664,
+      "mean_blue_xy_error_mm": 0.5939013085645393,
+      "mean_stable_placement_error_mm": 0.7735067365811175,
+      "mean_sim_seconds": 46.30200000002382
+    }
+  }
+}
